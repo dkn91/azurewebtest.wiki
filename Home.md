@@ -1,0 +1,3 @@
+Welcome to the azurewebtest wiki!
+
+This Projects is to walk beginners of the dev world to understand c# code snippets piece by piece. I have tried my best to commit at critical points that will help you in understanding the diffs between two  commits easily. My goal is to document the changes I do in c# to the extent where any new c# developer can actually look at the essential code without getting flabbergasted! (yes I used that word...)
